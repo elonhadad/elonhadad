@@ -1,54 +1,42 @@
 <h1 align="center">Hi, I'm Elon Hadad 👋</h1>
 
-<h3 align="center">
-  Backend & Cloud Engineer
-</h3>
-
 <p align="center">
+  <strong>Backend &amp; Cloud Engineer</strong><br>
   Go · Kubernetes · Cloud Native
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/elonhadad">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:elonhadad@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/elonhadad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:elonhadad@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
----
+### About
 
-### About me
+Backend & Cloud Engineer with 2.5 years of experience at SAP Labs Israel and a B.Sc. in Computer Science. I develop and maintain Go services in cloud-native environments, with a focus on backend logic, reliability, and troubleshooting.
 
-Backend & Cloud Engineer with 2.5 years of experience at SAP Labs Israel and a B.Sc. in Computer Science.
+I'm interested in backend engineering, platform engineering, and cloud infrastructure. Based in Ra'anana, Israel.
 
-I enjoy building backend services, working with cloud-native technologies, and solving complex engineering problems.
+Most of my professional contributions at SAP are in private enterprise repositories.
 
-- 📍 Based in Ra'anana, Israel
-- 💻 Working with Go and Kubernetes
-- 🔭 Interested in Backend, Platform Engineering and Cloud Infrastructure
-- ⚙️ Passionate about automation, reliability and developer tooling
+### Featured projects
 
-### Tech Stack
+| Project | What it demonstrates |
+| --- | --- |
+| [Job Processing Service](https://github.com/elonhadad/job-processing-service) | A Go HTTP service with PostgreSQL, repository abstractions, graceful shutdown, automated tests, and Docker Compose. |
+| [AI Market Workstation](https://github.com/elonhadad/ai-market-workstation) | A Python market-intelligence platform with MCP, provider fallback, caching, SQLite persistence, and a comprehensive test suite. |
 
-**Languages**
+### Technologies
 
-[![Languages](https://skillicons.dev/icons?i=go,python,bash)](https://skillicons.dev)
+**Languages & backend**
 
-**Cloud & Infrastructure**
+[![Go, Python, Bash and PostgreSQL](https://skillicons.dev/icons?i=go,python,bash,postgres)](https://skillicons.dev)
 
-[![Infrastructure](https://skillicons.dev/icons?i=kubernetes,docker,linux)](https://skillicons.dev)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+**Cloud & infrastructure**
 
-**Tools & Technologies**
+[![Kubernetes, Docker and Linux](https://skillicons.dev/icons?i=kubernetes,docker,linux)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,jenkins,postgres)](https://skillicons.dev)
+**Developer tools**
 
----
+[![Git, GitHub, GitHub Actions and Jenkins](https://skillicons.dev/icons?i=git,github,githubactions,jenkins)](https://skillicons.dev)
 
-<p align="center">
-  <a href="https://github.com/elonhadad?tab=repositories">
-    Explore my repositories
-  </a>
-</p>
+Also working with Helm.
