@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Elon Hadad 👋</h1>
 
 <p align="center">
-  <strong>Backend &amp; Cloud Engineer</strong><br>
+  <strong>Backend &amp; Platform Engineer</strong><br>
   Go · Kubernetes · Cloud Native
 </p>
 
@@ -12,11 +12,11 @@
 
 ### About
 
-Backend & Cloud Engineer with 2.5 years of experience at SAP Labs Israel and a B.Sc. in Computer Science. I develop and maintain Go services in cloud-native environments, with a focus on backend logic, reliability, and troubleshooting.
+Backend & Platform Engineer building cloud-native services in Go on Kubernetes, with professional experience at SAP Labs Israel and a B.Sc. in Computer Science.
 
-I'm interested in backend engineering, platform engineering, and cloud infrastructure. Based in Ra'anana, Israel.
+My work focuses on distributed systems, cloud resource orchestration, reliability, idempotency, and observability. I also build Python automation tools and AI-assisted engineering workflows using MCP integrations.
 
-Most of my professional contributions at SAP are in private enterprise repositories.
+Based in Ra'anana, Israel. Most of my professional contributions are in private enterprise repositories.
 
 ### Featured projects
 
@@ -39,4 +39,10 @@ Most of my professional contributions at SAP are in private enterprise repositor
 
 [![Git, GitHub, GitHub Actions and Jenkins](https://skillicons.dev/icons?i=git,github,githubactions,jenkins)](https://skillicons.dev)
 
-Also working with Helm.
+**Infrastructure & observability**
+
+Helm · Prometheus · Grafana · PromQL
+
+**Testing & automation**
+
+Ginkgo · Gomega · MCP
